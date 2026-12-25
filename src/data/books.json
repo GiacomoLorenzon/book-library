@@ -1921,5 +1921,95 @@
     "comment": "",
     "status": "Letto",
     "addedAt": "2026-12-25T10:25:32.637Z"
+  },
+  {
+    "isbn": "9788845941603",
+    "title": "Il dilemma del riccio",
+    "authors": [
+      "Toon Tellegen"
+    ],
+    "publisher": "Adelphi",
+    "year": 2014,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "placeholderColor": "#fefcdd",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T19:04:55.593Z"
+  },
+  {
+    "isbn": "9788806229832",
+    "title": "Scene di vita di provincia",
+    "authors": [
+      "J. M. Coetzee"
+    ],
+    "publisher": "Einaudi",
+    "year": 2011,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "placeholderColor": "#d3e2ff",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T19:09:56.758Z"
+  },
+  {
+    "isbn": "9788845927195",
+    "title": "Due",
+    "authors": [
+      "Irène Némirovsky"
+    ],
+    "publisher": "Adelphi",
+    "year": 2012,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788845927195-L.jpg",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T19:10:41.474Z"
+  },
+  {
+    "isbn": "9788845937972",
+    "title": "Parigi",
+    "authors": [
+      "Julien Green"
+    ],
+    "publisher": "Adelphi",
+    "year": 1983,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "placeholderColor": "#1b507b",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T19:13:59.727Z"
+  },
+  {
+    "isbn": "9788845913594",
+    "title": "Il concetto di tempo",
+    "authors": [
+      "Martin Heidegger"
+    ],
+    "publisher": "Adelphi",
+    "year": 1998,
+    "language": "Italiano",
+    "category": "Filosofia",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788845913594-L.jpg",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T19:14:41.844Z"
+  },
+  {
+    "isbn": "9788845911620",
+    "title": "Ricordi dal sottosuolo",
+    "authors": [
+      "Fëdor Dostoevskij"
+    ],
+    "publisher": "Adelphi",
+    "year": 1995,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "placeholderColor": "#cbf0ff",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T19:16:25.402Z"
   }
 ]
