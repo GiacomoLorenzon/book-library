@@ -1906,5 +1906,20 @@
     "comment": "",
     "status": "Non letto",
     "addedAt": "2026-12-25T09:03:50.273Z"
+  },
+  {
+    "isbn": "9788845924002",
+    "title": "Gioia di scrivere",
+    "authors": [
+      "Wisława Szymborska"
+    ],
+    "publisher": "Adelphi",
+    "year": 2009,
+    "language": "Russo testo a fronte",
+    "category": "Poesie",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788845924002-L.jpg",
+    "comment": "",
+    "status": "Letto",
+    "addedAt": "2026-12-25T10:25:32.637Z"
   }
 ]
