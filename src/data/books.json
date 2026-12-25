@@ -1741,5 +1741,170 @@
     "comment": "",
     "status": "Non letto",
     "addedAt": "2026-12-21T21:35:25.411Z"
+  },
+  {
+    "isbn": "9788845918421",
+    "title": "Cantico dei cantici. Un amore di gioventù in quattro parti",
+    "authors": [
+      "Sholem Aleykhem"
+    ],
+    "publisher": "Adelphi",
+    "year": 2004,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "placeholderColor": "#008cb4",
+    "comment": "",
+    "status": "In lettura",
+    "addedAt": "2026-12-25T08:44:42.206Z"
+  },
+  {
+    "isbn": "9788845931888",
+    "title": "Felici i felici",
+    "authors": [
+      "Yasmina Reza"
+    ],
+    "publisher": "Adelphi",
+    "year": 2013,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788845931888-L.jpg",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T08:45:46.855Z"
+  },
+  {
+    "isbn": "1708841938429",
+    "title": "Gli altri",
+    "authors": [
+      "Georges Simenon"
+    ],
+    "publisher": "Adelphi",
+    "year": 1962,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "placeholderColor": "#d6d6d6",
+    "comment": "",
+    "status": "Letto",
+    "addedAt": "2026-12-25T08:47:39.068Z"
+  },
+  {
+    "isbn": "9788845936081",
+    "title": "Relatività generale",
+    "authors": [
+      "Carlo Rovelli"
+    ],
+    "publisher": "Adelphi",
+    "year": 2021,
+    "language": "Italiano",
+    "category": "Fisica",
+    "placeholderColor": "#e11f00",
+    "comment": "",
+    "status": "In lettura",
+    "addedAt": "2026-12-25T08:50:19.048Z"
+  },
+  {
+    "isbn": "3213861870881",
+    "title": "Filastrocche lunghe e corte",
+    "authors": [
+      "Gianni Rodari"
+    ],
+    "publisher": "Einaudi",
+    "year": 1980,
+    "language": "Italiano",
+    "category": "Filastrocche",
+    "placeholderColor": "#fafff4",
+    "comment": "",
+    "status": "Letto",
+    "addedAt": "2026-12-25T08:52:56.124Z"
+  },
+  {
+    "isbn": "9788804586074",
+    "title": "Le cronache di Narnia",
+    "authors": [
+      "C. S. Lewis"
+    ],
+    "publisher": "Mondadori",
+    "year": 2008,
+    "language": "Italiano",
+    "category": "Fantasy",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788804586074-L.jpg",
+    "comment": "",
+    "status": "Letto",
+    "addedAt": "2026-12-25T08:56:27.011Z"
+  },
+  {
+    "isbn": "9788804759164",
+    "title": "Il tempo del bosco",
+    "authors": [
+      "Mario Calabresi"
+    ],
+    "publisher": "Mondadori",
+    "year": 2024,
+    "language": "Italiano",
+    "category": "Giornalismo",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788804759164-L.jpg",
+    "comment": "",
+    "status": "Letto",
+    "addedAt": "2026-12-25T08:57:20.648Z"
+  },
+  {
+    "isbn": "9788806218188",
+    "title": "Il giovane Holden",
+    "authors": [
+      "J. D. Salinger"
+    ],
+    "publisher": "Einaudi",
+    "year": 2014,
+    "language": "Italiano",
+    "category": "Narrativa",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788806218188-L.jpg",
+    "comment": "",
+    "status": "Letto",
+    "addedAt": "2026-12-25T08:58:04.351Z"
+  },
+  {
+    "isbn": "9788844041878",
+    "title": "Ultime lettere di Jacopo Ortis",
+    "authors": [
+      "Ugo Foscolo"
+    ],
+    "publisher": "Acquarelli",
+    "year": 2014,
+    "language": "Italiano",
+    "category": "Classici",
+    "placeholderColor": "#004d65",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T09:00:17.985Z"
+  },
+  {
+    "title": "Manifesto del partito comunista",
+    "authors": [
+      "Karl Marx",
+      "Friedrich Engels"
+    ],
+    "publisher": "Le idee",
+    "year": 1947,
+    "language": "Italiano",
+    "category": "Politica",
+    "placeholderColor": "#fff3f1",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T09:02:58.968Z"
+  },
+  {
+    "isbn": "9788804450870",
+    "title": "Il deserto dei tartari.",
+    "authors": [
+      "Dino Buzzati"
+    ],
+    "publisher": "Arnaldo Mondadori Editore",
+    "year": 1945,
+    "language": "Italiano",
+    "category": "Classici",
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9788804450870-L.jpg",
+    "comment": "",
+    "status": "Non letto",
+    "addedAt": "2026-12-25T09:03:50.273Z"
   }
 ]
