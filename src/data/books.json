@@ -1770,7 +1770,8 @@
     "coverUrl": "https://covers.openlibrary.org/b/isbn/9788845931888-L.jpg",
     "comment": "",
     "status": "Non letto",
-    "addedAt": "2026-12-25T08:45:46.855Z"
+    "addedAt": "2026-12-25T08:45:46.855Z",
+    "placeholderColor": "#a7c6ff"
   },
   {
     "isbn": "1708841938429",
